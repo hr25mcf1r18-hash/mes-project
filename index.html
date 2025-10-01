@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="logo">MessMate</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#orders">Orders</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- coursal -->
+    <section class="hero">
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="slide active" style="background-image: url('img\\messA\\mA.jpeg')">
+                    <div class="slide-content">
+                        <h1>Sunshine Mess</h1>
+                        <a href="#explore" class="cta-button">Explore Menu</a>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=2070')">
+                    <div class="slide-content">
+                        <h1>Green Plate Mess</h1>
+                        <a href="#explore" class="cta-button">Explore Menu</a>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1504754524776-8d6f7e2e6e81?q=80&w=2070')">
+                    <div class="slide-content">
+                        <h1>Healthy Bites Mess</h1>
+                        <a href="#explore" class="cta-button">Explore Menu</a>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc926?q=80&w=2070')">
+                    <div class="slide-content">
+                        <h1>Tasty Haven Mess</h1>
+                        <a href="#explore" class="cta-button">Explore Menu</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- mess-grid -->
+
+    <section id="mess" class="mess-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Mess</h2>
+                <p>Discover our premium mess facilities with world-class amenities</p>
+            </div>
+
+            <div class="mess-grid">
+                <div class="mess-card" onclick="goToMess('central')">
+                    <div class="mess-image">
+                        <div class="mess-overlay">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="mess-info">
+                        <h3>Krishna Mess</h3>
+                        <p>Our flagship dining facility with international cuisine and 24/7 service</p>
+                        <div class="mess-stats">
+                            <div class="stat">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Capacity</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">4.8/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Service</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="mess-card" onclick="goToMess('north')">
+                    <div class="mess-image">
+                        <div class="mess-overlay">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                    <div class="mess-info">
+                        <h3>North Wing Mess</h3>
+                        <p>Traditional Indian cuisine with modern cooking techniques and organic ingredients</p>
+                        <div class="mess-stats">
+                            <div class="stat">
+                                <div class="stat-number">300+</div>
+                                <div class="stat-label">Capacity</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">4.6/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">16hrs</div>
+                                <div class="stat-label">Service</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mess-card" onclick="goToMess('south')">
+                    <div class="mess-image">
+                        <div class="mess-overlay">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                    <div class="mess-info">
+                        <h3>South Wing Mess</h3>
+                        <p>Specialized in South Indian delicacies with authentic flavors and healthy options</p>
+                        <div class="mess-stats">
+                            <div class="stat">
+                                <div class="stat-number">250+</div>
+                                <div class="stat-label">Capacity</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">4.7/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">18hrs</div>
+                                <div class="stat-label">Service</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mess-card" onclick="goToMess('executive')">
+                    <div class="mess-image">
+                        <div class="mess-overlay">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                    <div class="mess-info">
+                        <h3>Executive Mess</h3>
+                        <p>Premium dining experience with continental cuisine and personalized service</p>
+                        <div class="mess-stats">
+                            <div class="stat">
+                                <div class="stat-number">100+</div>
+                                <div class="stat-label">Capacity</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">4.9/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">20hrs</div>
+                                <div class="stat-label">Service</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h3>MessMate</h3>
+                <p>Your trusted mess management solution</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#orders">Orders</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>Email: support@messmate.com</p>
+                <p>Phone: +91 123 456 7890</p>
+                <p>Address: 123 Food Street, Culinary City</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MessMate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function moveSlide(step) {
+            currentSlide = (currentSlide + step + totalSlides) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        // Auto-slide every 4 seconds
+        setInterval(() => {
+            moveSlide(1);
+        }, 4000);
+    </script>
+</body>
+
+</html>
